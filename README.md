@@ -24,6 +24,7 @@ A MERN app for doctors/clinics to upload patient-education videos and get a shar
 - **Server**: Express + Mongoose (MongoDB) + JWT auth + Multer (uploads) + Cloudflare R2 (video/image storage) + FFmpeg (`ffmpeg-static` + `fluent-ffmpeg`) + `p-queue` (background render queue)
 
 ## Project layout
+
 ```
 medishare/
   client/   React app — public upload page, watch page, admin dashboard, Frame Studio
